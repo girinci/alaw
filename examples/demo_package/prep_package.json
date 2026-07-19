@@ -1,0 +1,158 @@
+{
+  "research_memo": {
+    "memo_items": [
+      {
+        "kanun": "İş Kanunu",
+        "madde_no": "19",
+        "why_relevant": "İşveren fesih bildirimini yazılı yapmak ve sebebini açık, kesin biçimde belirtmek zorundadır; davranış veya verim nedenli fesihte işçinin savunması alınmadan fesih yapılamaz.",
+        "connection_to_case": "Davacının savunması alınmadan 'performans düşüklüğü' gerekçesiyle fesih yapıldığı iddiası, feshin usulden sakatlığı tartışmasının merkezindedir.",
+        "related_passage_ids": ["p2"],
+        "dogrulanamadi": false
+      },
+      {
+        "kanun": "İş Kanunu",
+        "madde_no": "41",
+        "why_relevant": "Haftalık 45 saati aşan çalışmalar fazla çalışmadır ve %50 zamlı ücrete tabidir; yıllık üst sınır 270 saattir.",
+        "connection_to_case": "Davacının günde ortalama 2 saatlik fazla çalışma iddiası ile sözleşmedeki '270 saate kadar ücrete dahil' klozunun kapsamı bu maddeye göre değerlendirilecektir.",
+        "related_passage_ids": ["p3", "p9"],
+        "dogrulanamadi": false
+      },
+      {
+        "kanun": "İş Kanunu",
+        "madde_no": "32",
+        "why_relevant": "Ücret alacaklarında zamanaşımı süresi beş yıldır.",
+        "connection_to_case": "Davalının fazla mesai alacağına yönelik zamanaşımı def'i, dava tarihinden geriye beş yılı aşan dönem alacaklarını kapsar; 2019 başına ait alacaklar risk altındadır.",
+        "related_passage_ids": ["p6"],
+        "dogrulanamadi": false
+      },
+      {
+        "kanun": "1475",
+        "madde_no": "14",
+        "why_relevant": "Kıdem tazminatına hak kazanma koşullarını ve hesap esasını (her tam yıl için 30 günlük ücret, son giydirilmiş ücret) düzenler.",
+        "connection_to_case": "Yaklaşık 4 yıl 10,5 aylık kıdem ve giydirilmiş ücret tartışması kıdem tazminatı hesabının temelidir.",
+        "related_passage_ids": ["p2", "p7"],
+        "dogrulanamadi": false
+      },
+      {
+        "kanun": "İş Kanunu",
+        "madde_no": "17",
+        "why_relevant": "Bildirim sürelerine uyulmadan yapılan fesihte ihbar tazminatı doğar; 3 yıldan fazla kıdemde bildirim süresi 8 haftadır.",
+        "connection_to_case": "Davacıya bildirim süresi tanınmadan fesih yapıldığı iddiası ihbar tazminatı talebinin dayanağıdır.",
+        "related_passage_ids": ["p2", "p10"],
+        "dogrulanamadi": false
+      },
+      {
+        "kanun": "İş Kanunu",
+        "madde_no": "59",
+        "why_relevant": "Sözleşme sona erdiğinde kullanılmayan yıllık izinlerin ücreti son ücret üzerinden ödenir.",
+        "connection_to_case": "Davacının 14 gün, davalının ise yalnızca 4 gün bakiye izin bulunduğu yönündeki uyuşmazlıkta izin defteri kayıtları belirleyici olacaktır.",
+        "related_passage_ids": ["p4", "p7"],
+        "dogrulanamadi": false
+      }
+    ]
+  },
+  "strengths_weaknesses": {
+    "strengths": [
+      {
+        "finding": "Fesih bildirimi somut sebep içermiyor ve davacının yazılı savunması alınmamış; İş Kanunu m.19'daki usul güvenceleri ihlal edilmiş görünüyor.",
+        "supporting_article": { "kanun": "İş Kanunu", "madde_no": "19", "dogrulanamadi": false },
+        "source_passage_ids": ["p2"]
+      },
+      {
+        "finding": "Fazla çalışma iddiası tanık ve giriş-çıkış kayıtlarıyla desteklenebilir durumda; sözleşmedeki 09.00-18.00 mesai düzeni ile fiili 20.00'ye kadar çalışma iddiası arasındaki fark ispatlanabilir.",
+        "supporting_article": { "kanun": "İş Kanunu", "madde_no": "41", "dogrulanamadi": false },
+        "source_passage_ids": ["p3", "p8"]
+      },
+      {
+        "finding": "Arabuluculuk dava şartı yerine getirilmiş; son tutanak dosyaya sunulabilir durumda.",
+        "supporting_article": { "kanun": "İş Kanunu", "madde_no": "20", "dogrulanamadi": false },
+        "source_passage_ids": ["p4"]
+      }
+    ],
+    "weaknesses": [
+      {
+        "finding": "Sözleşmenin 7. maddesindeki 'yıllık 270 saate kadar fazla çalışma ücrete dahildir' klozu davacı aleyhinedir.",
+        "risk_explanation": "Yargı uygulamasında bu tür klozlar yıllık 270 saate kadar geçerli kabul edilebilmektedir; fazla mesai talebinin önemli kısmı bu kloz nedeniyle reddedilebilir. 270 saati aşan çalışmanın ayrıca ispatı gerekir.",
+        "source_passage_ids": ["p9"]
+      },
+      {
+        "finding": "İşverenin 05.12.2023 tarihli yazılı ihtarı ve devamsızlık iddiası, feshin tümüyle dayanaksız olmadığı izlenimi yaratabilir.",
+        "risk_explanation": "İhtar ve devamsızlık tutanakları doğrulanırsa geçerli neden tartışması işveren lehine güçlenir; devamsızlığın mazerete dayandığı ayrıca ispatlanmalıdır.",
+        "source_passage_ids": ["p5"]
+      },
+      {
+        "finding": "Fazla mesai alacağının 2019-2020 dönemine ait kısmı zamanaşımı riski altındadır.",
+        "risk_explanation": "Beş yıllık zamanaşımı nedeniyle dava tarihinden geriye beş yılı aşan dönem alacakları reddedilebilir.",
+        "source_passage_ids": ["p6"]
+      }
+    ]
+  },
+  "counter_arguments": {
+    "counter_arguments": [
+      {
+        "argument": "İş sözleşmesinin 7. maddesi uyarınca yıllık 270 saate kadar fazla çalışma ücreti aylık ücrete dahildir; davacının fazla mesai talebi bu kloz karşısında dayanaksızdır.",
+        "supporting_article": { "kanun": "İş Kanunu", "madde_no": "41", "dogrulanamadi": false },
+        "strength_rating": 5,
+        "suggested_response": "Klozun geçerliliği kabul edilse dahi yalnızca yıllık 270 saati kapsar; davacının haftalık ~9 saat fazla çalışması yıllık yaklaşık 430 saate ulaşmaktadır. 270 saati aşan kısım için ücret talep edilebilir ve bu fark giriş-çıkış kayıtlarıyla ispatlanacaktır.",
+        "source_passage_ids": ["p9", "p3"]
+      },
+      {
+        "argument": "Fazla mesai alacağının beş yıllık zamanaşımına uğrayan dönemi talep edilemez.",
+        "supporting_article": { "kanun": "TBK", "madde_no": "147", "dogrulanamadi": false },
+        "strength_rating": 4,
+        "suggested_response": "Zamanaşımı def'i yalnızca dava tarihinden geriye beş yılı aşan dönemi etkiler; talebin ağırlıklı kısmı 2020 sonrasına aittir. Ayrıca arabuluculuk başvurusu zamanaşımını durdurmuştur.",
+        "source_passage_ids": ["p6", "p4"]
+      },
+      {
+        "argument": "Fesih; üst üste üç dönem hedef tutturamama ve 08-09 Ocak 2024 devamsızlığına dayalı geçerli nedenle yapılmıştır, 05.12.2023 tarihli yazılı ihtar mevcuttur.",
+        "supporting_article": { "kanun": "İş Kanunu", "madde_no": "18", "dogrulanamadi": false },
+        "strength_rating": 3,
+        "suggested_response": "Geçerli neden iddiasına rağmen m.19'daki usul izlenmemiştir: fesih bildirimi sebep içermemekte ve davacının savunması alınmamıştır. Usule aykırılık tek başına feshi sakatlar; ihtarın tebliği de ispata muhtaçtır.",
+        "source_passage_ids": ["p5", "p2"]
+      },
+      {
+        "argument": "Davacı 2023'te 10 gün izin kullanmış ve izin defterini imzalamıştır; izin ücreti hesabı hatalıdır.",
+        "supporting_article": { "kanun": "İş Kanunu", "madde_no": "59", "dogrulanamadi": false },
+        "strength_rating": 2,
+        "suggested_response": "İzin defteri kayıtlarının incelenmesi talep edilir; imzalı kayıt yalnızca kullandırılan günleri ispatlar, bakiye izin için işverenin tüm çalışma dönemine ilişkin kayıt sunması gerekir.",
+        "source_passage_ids": ["p7"]
+      }
+    ],
+    "procedural_objections": [
+      {
+        "objection_type": "zamanasimi",
+        "explanation": "Davalı, fazla mesai alacağının beş yılı aşan dönemi için zamanaşımı def'ini açıkça ileri sürmüştür; ıslahla artırılan taleplere karşı da yenilenebilir.",
+        "supporting_article": { "kanun": "İş Kanunu", "madde_no": "32", "dogrulanamadi": false }
+      },
+      {
+        "objection_type": "arabuluculuk",
+        "explanation": "Dava şartı olan arabuluculuk son tutanağının dava dilekçesine eklendiği teyit edilmelidir; eksikse tamamlanabilir sürede giderilmelidir.",
+        "supporting_article": { "kanun": "İş Kanunu", "madde_no": "20", "dogrulanamadi": false }
+      },
+      {
+        "objection_type": "diger",
+        "explanation": "Belirsiz alacak davası koşullarının (HMK m.107) oluşup oluşmadığı davalı tarafından tartışmaya açılabilir.",
+        "supporting_article": { "kanun": "HMK", "madde_no": "107", "dogrulanamadi": true }
+      }
+    ],
+    "missing_evidence_risks": [
+      {
+        "risk": "İşyeri giriş-çıkış kayıtları henüz dosyada değil.",
+        "explanation": "Fazla mesainin birincil yazılı delili işveren uhdesindedir; mahkemeden celbi istenmezse ispat tanık beyanına kalır ve takdiri delil zayıflığı doğar."
+      },
+      {
+        "risk": "Devamsızlık günlerine ilişkin mazeret belgesi sunulmamış.",
+        "explanation": "08-09 Ocak 2024 devamsızlığının haklı mazerete dayandığı belgelenemezse işverenin geçerli neden savunması güçlenir."
+      }
+    ]
+  },
+  "draft_text": "Bu bir yapay zeka taslağıdır; kullanılmadan önce hukukçu tarafından gözden geçirilmelidir.\n\nİSTANBUL ANADOLU 5. İŞ MAHKEMESİ'NE\n\nDOSYA NO: 2024/456 E.\n\nBEYANDA BULUNAN (DAVACI): Mehmet Demir\nVEKİLİ: Av. Ayşe Kaya\n\nKONU: Davalı cevaplarına karşı beyanlarımız ile fazla mesai ve tazminat taleplerimizin dayanaklarının sunulmasıdır.\n\nAÇIKLAMALAR:\n\n1. FESHİN USULE AYKIRILIĞI: Davalı işveren feshi 'geçerli nedene' dayandırmakta ise de fesih bildirimi somut sebep içermemekte, müvekkilin savunması alınmamıştır. Davranış ve verim nedenli fesihlerde yazılı savunma alınması zorunludur (İş Kanunu m.19). Usule aykırı fesih karşısında müvekkilin kıdem tazminatı (1475 m.14) ve ihbar tazminatı (İş Kanunu m.17) talepleri yerindedir.\n\n2. FAZLA MESAİ ALACAĞI: Sözleşmenin 7. maddesindeki kloz, en fazla yıllık 270 saatlik fazla çalışmayı kapsayabilir (İş Kanunu m.41). Müvekkilin haftalık ortalama 9 saat fazla çalışması yıllık bazda bu sınırı açıkça aşmaktadır. 270 saati aşan çalışma süreleri için fazla mesai ücreti talep hakkımız saklıdır; işyeri giriş-çıkış kayıtlarının celbini talep ederiz.\n\n3. ZAMANAŞIMI DEF'İNE KARŞI: Beş yıllık zamanaşımı (İş Kanunu m.32) yalnızca dava tarihinden geriye beş yılı aşan dönemi kapsayabilir; talebin esaslı bölümü süre içindedir.\n\n4. YILLIK İZİN: İzin defterinin yalnızca 2023 yılına ilişkin kısmı sunulmuştur; tüm çalışma dönemine ilişkin kayıtların ibrazını talep ederiz (İş Kanunu m.59).\n\nSONUÇ VE İSTEM: Açıklanan nedenlerle davalı itirazlarının reddi ile taleplerimiz doğrultusunda karar verilmesini saygıyla arz ve talep ederiz.",
+  "unverified_citations": [
+    {
+      "stage": "counter_arguments",
+      "citation_type": "legislation",
+      "citation": "HMK m.107",
+      "context": "Belirsiz alacak davası koşullarının (HMK m.107) oluşup oluşmadığı davalı tarafından tartışmaya açılabilir."
+    }
+  ]
+}

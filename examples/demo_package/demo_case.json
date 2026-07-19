@@ -1,0 +1,108 @@
+{
+  "title": "DEMO — Demir / Yıldız Tekstil (işçilik alacakları)",
+  "case_type": "is_hukuku",
+  "represented_party": "davaci",
+  "documents": [
+    {
+      "file_name": "dava_dilekcesi.pdf",
+      "document_type": "dilekce",
+      "page_count": 2,
+      "passages": [
+        {
+          "key": "p1",
+          "page_number": 1,
+          "text": "DAVACI: Mehmet Demir. DAVALI: Yıldız Tekstil San. ve Tic. A.Ş. KONU: Fazlaya ilişkin haklarımız saklı kalmak kaydıyla; 85.000 TL kıdem tazminatı, 25.000 TL ihbar tazminatı, 40.000 TL fazla mesai ücreti ve 12.000 TL yıllık izin ücreti alacaklarının faiziyle birlikte davalıdan tahsili talebidir."
+        },
+        {
+          "key": "p2",
+          "page_number": 1,
+          "text": "Müvekkil Mehmet Demir, 01.03.2019 tarihinde davalı şirkette satış temsilcisi olarak çalışmaya başlamış; iş sözleşmesi 15.01.2024 tarihinde işveren tarafından feshedilmiştir. Son brüt ücreti 32.000 TL'dir. Fesih, 'performans düşüklüğü' gerekçesine dayandırılmış; ancak müvekkilin yazılı savunması alınmamış, fesih bildirimi somut bir sebep içermemiştir."
+        },
+        {
+          "key": "p3",
+          "page_number": 1,
+          "text": "Müvekkil, çalışma süresi boyunca hafta içi ortalama 09.00-20.00 saatleri arasında çalışmış, haftalık 45 saati aşan yaklaşık 9 saatlik fazla çalışma ücreti ödenmemiştir. Bu husus tanık beyanları ve işyeri giriş-çıkış kayıtları ile ispatlanacaktır."
+        },
+        {
+          "key": "p4",
+          "page_number": 2,
+          "text": "Müvekkilin kullandırılmayan 14 gün yıllık izni bulunmaktadır. 21.02.2024 tarihinde arabuluculuk başvurusu yapılmış, 11.03.2024 tarihli son tutanak ile süreç anlaşmama ile sonuçlanmıştır. Deliller: iş sözleşmesi, ücret bordroları, giriş-çıkış kayıtları, tanık beyanları, arabuluculuk son tutanağı."
+        }
+      ]
+    },
+    {
+      "file_name": "cevap_dilekcesi.pdf",
+      "document_type": "cevap_dilekcesi",
+      "page_count": 2,
+      "passages": [
+        {
+          "key": "p5",
+          "page_number": 1,
+          "text": "Davacının iş sözleşmesi, satış hedeflerinin üst üste üç dönem boyunca tutturulamaması ve 08-09 Ocak 2024 tarihlerinde mazeretsiz devamsızlık yapması nedeniyle geçerli nedenle feshedilmiştir. Fesih öncesinde davacıya 05.12.2023 tarihli yazılı ihtar verilmiştir."
+        },
+        {
+          "key": "p6",
+          "page_number": 1,
+          "text": "Fazla mesai iddiaları gerçeği yansıtmamaktadır. İş sözleşmesinin 7. maddesi uyarınca yıllık 270 saate kadar fazla çalışma ücreti aylık ücrete dahildir. Ayrıca fazla mesai alacağı iddialarının beş yıllık zamanaşımına uğrayan kısmı için zamanaşımı def'ini ileri sürüyoruz."
+        },
+        {
+          "key": "p7",
+          "page_number": 2,
+          "text": "Davacıya 2023 yılı içerisinde 10 gün yıllık izin kullandırılmış olup izin defterinde imzası mevcuttur. Kıdem tazminatı hesabında esas alınan ücret, yan haklar eklenerek şişirilmiştir; giydirilmiş ücret hesabına itiraz ederiz."
+        }
+      ]
+    },
+    {
+      "file_name": "is_sozlesmesi.pdf",
+      "document_type": "sozlesme",
+      "page_count": 1,
+      "passages": [
+        {
+          "key": "p8",
+          "page_number": 1,
+          "text": "MADDE 5 — ÜCRET: İşçiye aylık brüt 8.500 TL ücret ödenir. MADDE 6 — ÇALIŞMA SÜRESİ: Haftalık çalışma süresi 45 saattir; çalışma günleri Pazartesi-Cumartesi olup günlük çalışma saatleri 09.00-18.00 arasındadır."
+        },
+        {
+          "key": "p9",
+          "page_number": 1,
+          "text": "MADDE 7 — FAZLA ÇALIŞMA: İşçi, işverenin talebi hâlinde fazla çalışma yapmayı kabul eder. Yıllık 270 saate kadar fazla çalışma ücreti aylık ücrete dahildir."
+        },
+        {
+          "key": "p10",
+          "page_number": 1,
+          "text": "MADDE 9 — SÖZLEŞMENİN FESHİ: Taraflar, 4857 sayılı İş Kanunu'nun bildirim sürelerine ilişkin hükümlerine uymak kaydıyla sözleşmeyi feshedebilir. İşçinin ahlak ve iyi niyet kurallarına aykırı davranışı hâlinde işveren sözleşmeyi bildirimsiz feshedebilir."
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "parties": {
+      "davaci": "Mehmet Demir",
+      "davali": "Yıldız Tekstil San. ve Tic. A.Ş."
+    },
+    "dispute_subject": "İşveren feshine dayalı işçilik alacakları uyuşmazlığı: kıdem ve ihbar tazminatı ile fazla mesai ve yıllık izin ücreti talepleri; işveren fesihte geçerli neden ve sözleşmedeki 270 saat fazla çalışma klozuna dayanmaktadır.",
+    "claims": [
+      "85.000 TL kıdem tazminatı",
+      "25.000 TL ihbar tazminatı",
+      "40.000 TL fazla mesai ücreti",
+      "12.000 TL yıllık izin ücreti"
+    ],
+    "case_type_prediction": "is_hukuku",
+    "event_chronology": [
+      { "date": "01.03.2019", "event": "Davacının satış temsilcisi olarak işe başlaması", "source_passage_id": "p2" },
+      { "date": "05.12.2023", "event": "İşverence davacıya yazılı ihtar verildiği iddiası", "source_passage_id": "p5" },
+      { "date": "08-09.01.2024", "event": "İşverene göre mazeretsiz devamsızlık", "source_passage_id": "p5" },
+      { "date": "15.01.2024", "event": "İş sözleşmesinin işverence feshi", "source_passage_id": "p2" },
+      { "date": "21.02.2024", "event": "Arabuluculuk başvurusu", "source_passage_id": "p4" },
+      { "date": "11.03.2024", "event": "Arabuluculuk son tutanağı (anlaşmama)", "source_passage_id": "p4" }
+    ],
+    "key_evidence": [
+      { "evidence": "Belirsiz süreli iş sözleşmesi (270 saat fazla çalışma klozu içerir)", "source_passage_id": "p9" },
+      { "evidence": "İşyeri giriş-çıkış kayıtları ve tanık beyanları (fazla mesai ispatı)", "source_passage_id": "p3" },
+      { "evidence": "05.12.2023 tarihli yazılı ihtar (işveren delili)", "source_passage_id": "p5" },
+      { "evidence": "İzin defteri kayıtları (işveren delili)", "source_passage_id": "p7" },
+      { "evidence": "Arabuluculuk son tutanağı", "source_passage_id": "p4" }
+    ],
+    "validation_warnings": []
+  }
+}

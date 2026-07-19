@@ -1,0 +1,76 @@
+{
+  "opening": "Sayın meslektaşım, davanızın bel kemiği olan fazla mesai talebi daha ilk celsede çökecektir. Müvekkilinizin bizzat imzaladığı iş sözleşmesinin 7. maddesi açıktır: yıllık 270 saate kadar fazla çalışma ücreti aylık ücrete dahildir. İmzasını inkâr etmeyen bir işçinin, kabul ettiği klozun bedelini şimdi mahkemeden istemesi dürüstlük kuralıyla bağdaşır mı? 40.000 TL'lik fazla mesai talebinizin hukuki dayanağını açıklamanızı rica ediyorum.",
+  "turns": [
+    {
+      "seed_id": 2,
+      "evaluation": {
+        "answer_strength": 4,
+        "missed_points": [
+          "Yıllık fiili fazla çalışmanın (~430 saat) 270 saatlik sınırı aştığı sayısal olarak vurgulanabilirdi."
+        ],
+        "suggested_articles": [{ "kanun": "İş Kanunu", "madde_no": "41" }],
+        "better_response_hint": "Klozun geçerliliğini tartışmak yerine kapsam sınırını (270 saat/yıl) merkeze alın ve aşan kısmı giriş-çıkış kayıtlarıyla ispatlayacağınızı belirtin."
+      },
+      "reply": "Kloz sınırına ilişkin itirazınızı not ediyorum sayın meslektaşım; 270 saati aşan çalışmayı ispat külfeti elbette sizdedir ve elinizde henüz tek bir yazılı kayıt yok. Ancak asıl meseleye geleyim: talep ettiğiniz fazla mesai alacağının 2019 yılına uzanan kısmı beş yıllık zamanaşımına uğramıştır. Zamanaşımı def'imizi dilekçemizde açıkça ileri sürdük. Bu dönem alacaklarını hangi hukuki gerekçeyle talep edebiliyorsunuz?"
+    },
+    {
+      "seed_id": 3,
+      "evaluation": {
+        "answer_strength": 2,
+        "missed_points": [
+          "Arabuluculuk başvurusunun zamanaşımını durdurduğu (21.02.2024 başvuru tarihi) belirtilmedi.",
+          "Talebin ağırlıklı kısmının 2020 sonrası döneme ait olduğu ve def'in etkisinin sınırlı kaldığı vurgulanmadı."
+        ],
+        "suggested_articles": [
+          { "kanun": "TBK", "madde_no": "147" },
+          { "kanun": "İş Kanunu", "madde_no": "32" }
+        ],
+        "better_response_hint": "Zamanaşımı def'inin yalnızca dava tarihinden geriye beş yılı aşan dilimi etkilediğini söyleyin ve arabuluculuk sürecinin süreyi durdurduğunu ekleyin."
+      },
+      "reply": "Yanıtınız def'imizin özünü karşılamadı sayın meslektaşım; mahkemenin de dikkatinden kaçmayacaktır. Devam ediyorum: müvekkilim feshi keyfî yapmamıştır. Davacı üst üste üç dönem satış hedeflerini tutturamamış, 8 ve 9 Ocak 2024 tarihlerinde mazeretsiz işe gelmemiştir. Elimizde 05.12.2023 tarihli yazılı ihtar mevcuttur. Geçerli nedene dayalı bu fesih karşısında kıdem ve ihbar tazminatı talebinizi neye dayandırıyorsunuz?"
+    },
+    {
+      "seed_id": null,
+      "evaluation": {
+        "answer_strength": 5,
+        "missed_points": [],
+        "suggested_articles": [{ "kanun": "İş Kanunu", "madde_no": "19" }],
+        "better_response_hint": "Güçlü bir yanıt: usul güvencesi vurgusu (savunma alınmaması) doğru merkezdeydi."
+      },
+      "reply": "Usul itirazınızı kayda geçirtmeyi başardınız sayın meslektaşım; savunma alınmadığı iddianızı celsede tanıkla sınayacağız. Söyleyeceklerim şimdilik bu kadardır Sayın Hâkim; ihtarnamenin tebliğ şerhini ve izin defterinin aslını bir sonraki celse ibraz edeceğiz. Beyanlarımızı tekrar eder, davanın reddini talep ederiz.",
+      "closing": true
+    }
+  ],
+  "report": {
+    "overall_summary": "Genel olarak duruşmaya büyük ölçüde hazırsınız. Feshin usule aykırılığı (savunma alınmaması) savunmanız güçlü ve mevzuat dayanağıyla kurulmuş durumda. Fazla mesai klozuna verdiğiniz yanıt doğru stratejiye oturdu ancak sayısal netlik eksikti. En zayıf anınız zamanaşımı def'ine karşı verdiğiniz yanıttı: arabuluculuğun süreyi durdurduğu ve def'in yalnızca sınırlı bir dönemi etkilediği söylenmeden geçildi. Duruşma öncesi zamanaşımı hesabını tarih tarih çıkarmanız önerilir.",
+    "overall_score": 4,
+    "strongest_answer": {
+      "question": "Geçerli nedene dayalı fesih karşısında kıdem ve ihbar tazminatı talebinizi neye dayandırıyorsunuz?",
+      "answer_excerpt": "Fesih bildirimi somut sebep içermiyor ve müvekkilin yazılı savunması alınmadı; m.19'daki usul güvenceleri ihlal edildi.",
+      "comment": "Usul güvencesine odaklanmak doğru strateji: geçerli neden tartışmasına girmeden feshi usulden sakatlamak işveren savunmasını etkisizleştirir."
+    },
+    "weakest_answer": {
+      "question": "Zamanaşımına uğrayan dönem alacaklarını hangi gerekçeyle talep edebiliyorsunuz?",
+      "answer_excerpt": "Alacaklarımızın tamamını talep etme hakkımız var.",
+      "comment": "Def'in kapsamı daraltılmadan bırakıldı; arabuluculuk başvurusunun zamanaşımını durdurduğu ve talebin ağırlıklı kısmının süre içinde olduğu vurgulanmalıydı."
+    },
+    "counter_argument_performance": [
+      { "seed_id": 1, "argument": "270 saatlik fazla çalışma klozu", "handled": "iyi", "note": "Kloz kapsam sınırı doğru vurgulandı; sayısal ispat planı eklenmeli." },
+      { "seed_id": 2, "argument": "Fazla mesaide zamanaşımı def'i", "handled": "zayif", "note": "Arabuluculuğun süreyi durdurması hiç dile getirilmedi." },
+      { "seed_id": 3, "argument": "Geçerli nedene dayalı fesih savunması", "handled": "iyi", "note": "m.19 usul güvencesi argümanı isabetliydi." },
+      { "seed_id": 4, "argument": "İzin defteri imzası", "handled": "ele_alinmadi", "note": "Oturumda bu konuya sıra gelmedi; izin kayıtları stratejisi hazırlanmalı." }
+    ],
+    "recommended_articles": [
+      { "kanun": "TBK", "madde_no": "147", "reason": "Beş yıllık zamanaşımının kapsamı ve dönemsel edim niteliği." },
+      { "kanun": "İş Kanunu", "madde_no": "41", "reason": "270 saat sınırı ve fazla çalışma ücreti hesabı." },
+      { "kanun": "İş Kanunu", "madde_no": "26", "reason": "Haklı nedenle feshte altı iş günlük hak düşürücü süre." }
+    ],
+    "recommendations": [
+      "Dava tarihine göre zamanaşımı hesabını dönem dönem çıkarın ve arabuluculuk başvurusunun durdurma etkisini not edin.",
+      "İşyeri giriş-çıkış kayıtlarının mahkemece celbi için ara karar talebi hazırlayın.",
+      "Yıllık fiili fazla çalışma saatini (haftalık 9 saat × 48 hafta ≈ 430 saat) tek sayfalık hesap tablosuna dönüştürün.",
+      "05.12.2023 tarihli ihtarın tebliğ şerhini isteyin; tebliğ edilmemişse geçerli neden savunmasını bu noktadan zayıflatın.",
+      "İzin defterinin tüm çalışma dönemini kapsayıp kapsamadığını ilk celsede sorgulayın."
+    ]
+  }
+}

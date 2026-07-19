@@ -1,8 +1,10 @@
-"""Preparation package retrieval and draft generation endpoints."""
+"""Preparation package retrieval, draft generation and PDF export."""
 
+import asyncio
 import logging
 
 from fastapi import APIRouter, Depends, HTTPException
+from fastapi.responses import FileResponse
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
@@ -74,6 +76,26 @@ async def get_package(case_id: int, db: AsyncSession = Depends(get_db)):
     await get_case_or_404(case_id, db)
     package = await get_latest_package(case_id, db)
     return package_to_schema(package)
+
+
+@router.get("/{case_id}/package/pdf")
+async def download_package_pdf(case_id: int, db: AsyncSession = Depends(get_db)):
+    from ..services.pdf_export import build_package_pdf
+
+    case = await get_case_or_404(case_id, db)
+    package = await get_latest_package(case_id, db)
+    result = await db.execute(select(CaseSummary).where(CaseSummary.case_id == case_id))
+    stored_summary = result.scalar_one_or_none()
+    summary_json = stored_summary.summary_json if stored_summary else {}
+
+    path = await asyncio.to_thread(build_package_pdf, case, summary_json, package)
+    package.pdf_path = str(path)
+    await db.commit()
+    return FileResponse(
+        path,
+        media_type="application/pdf",
+        filename=f"alaw_hazirlik_paketi_{case_id}.pdf",
+    )
 
 
 @router.post("/{case_id}/draft", response_model=PrepPackageOut)

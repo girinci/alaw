@@ -21,10 +21,12 @@ def _resolve_kanun_no(kanun: str) -> str | None:
 
 
 def _fetch_article(kanun_no: str, madde_no: str) -> dict | None:
-    store = get_vector_store()
-    collection = store.client.get_or_create_collection(
-        MEVZUAT_COLLECTION, embedding_function=store.embedding_function
-    )
+    # Plain get-by-id needs no embeddings, so skip the (expensive)
+    # sentence-transformers embedding function entirely.
+    try:
+        collection = get_vector_store().client.get_collection(MEVZUAT_COLLECTION)
+    except Exception:  # noqa: BLE001 — collection not ingested yet
+        return None
     result = collection.get(ids=[f"{kanun_no}-m{madde_no}"])
     if not result["ids"]:
         return None

@@ -374,6 +374,28 @@ async def get_rehearsal_report(session_id: int, db: AsyncSession = Depends(get_d
     return RehearsalReport.model_validate(session.evaluation_json)
 
 
+@router.get("/api/rehearsal/{session_id}/report/pdf")
+async def download_rehearsal_report_pdf(session_id: int, db: AsyncSession = Depends(get_db)):
+    from fastapi.responses import FileResponse
+
+    from ..services.pdf_export import build_rehearsal_report_pdf
+
+    session = await _get_session_or_404(session_id, db)
+    if not session.evaluation_json:
+        raise HTTPException(
+            status_code=404, detail="Rapor henüz oluşturulmadı; önce provayı bitirin."
+        )
+    case = await db.get(Case, session.case_id)
+    path = await asyncio.to_thread(
+        build_rehearsal_report_pdf, session, session.evaluation_json, case
+    )
+    return FileResponse(
+        path,
+        media_type="application/pdf",
+        filename=f"alaw_prova_raporu_{session_id}.pdf",
+    )
+
+
 @router.get("/api/rehearsal/{session_id}", response_model=RehearsalSessionOut)
 async def get_rehearsal_session(session_id: int, db: AsyncSession = Depends(get_db)):
     session = await _get_session_or_404(session_id, db)
