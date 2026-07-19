@@ -1,0 +1,22 @@
+You are extracting intermediate findings from a GROUP of passages belonging to the documents of one Turkish legal case (dava dosyası). Other groups are processed separately; a later step merges all findings. Therefore extract everything relevant from THESE passages only, and do not speculate about content you cannot see.
+
+Each passage below starts with its numeric passage_id and source location. Every finding you produce MUST reference the passage_id it was taken from.
+
+PASSAGES:
+$passages_block
+
+Extract:
+- parties_hints: names/titles of davacı and davalı if visible in these passages
+- claims: concrete talep/iddia items (e.g. amounts claimed, requested rulings)
+- events: dated or datable events for the chronology (keep dates exactly as written, e.g. "15.03.2024")
+- evidence: evidence items mentioned (belgeler, tanıklar, bilirkişi raporları, kayıtlar...)
+- dispute_hints: short phrases describing what the dispute is about
+
+Return ONLY valid JSON in exactly this shape (all text values in Turkish; empty string/list when nothing found):
+{
+  "parties_hints": {"davaci": "", "davali": ""},
+  "claims": [{"claim": "", "source_passage_id": 0}],
+  "events": [{"date": "", "event": "", "source_passage_id": 0}],
+  "evidence": [{"evidence": "", "source_passage_id": 0}],
+  "dispute_hints": [""]
+}

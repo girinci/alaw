@@ -1,0 +1,26 @@
+You will merge intermediate findings — extracted group by group from ALL documents of one Turkish legal case — into a single, final case summary (dava özeti).
+
+DOCUMENTS IN THE CASE FILE:
+$documents_block
+
+INTERMEDIATE FINDINGS (JSON, one object per passage group):
+$findings_block
+
+Merge rules:
+- Deduplicate: the same event/claim/evidence may appear in several groups; keep one entry and pick the most specific source_passage_id.
+- Resolve party names into their fullest form seen in the findings.
+- Order event_chronology by date (ascending); keep dates exactly as written in the findings.
+- Only use passage_id values that appear in the findings above — never invent one. If an item truly has no source, set source_passage_id to null.
+- dispute_subject: 1-3 sentences describing the core of the dispute.
+- case_type_prediction: exactly one of is_hukuku | borclar | tuketici | kira | aile | diger.
+- All text values in Turkish, professional legal register.
+
+Return ONLY valid JSON in exactly this shape:
+{
+  "parties": {"davaci": "", "davali": ""},
+  "dispute_subject": "",
+  "claims": [""],
+  "case_type_prediction": "diger",
+  "event_chronology": [{"date": "", "event": "", "source_passage_id": 0}],
+  "key_evidence": [{"evidence": "", "source_passage_id": 0}]
+}
