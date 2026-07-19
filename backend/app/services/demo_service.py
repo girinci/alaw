@@ -76,6 +76,45 @@ async def seed_demo_case() -> None:
         logger.info("Demo case '%s' seeded with id=%d", case.title, case.id)
 
 
+async def build_passage_key_map(db, case_id: int) -> dict[str, int]:
+    """Rebuild the fixture-key -> DB-id mapping for the seeded demo case.
+
+    Keys are deterministic: fixtures label passages "p1", "p2", ... in
+    document order, which matches the insertion order used by
+    seed_demo_case (documents ordered as in the fixture, passages by
+    passage_index).
+    """
+    from sqlalchemy import select
+
+    from ..models import Document, Passage
+
+    result = await db.execute(
+        select(Passage.id)
+        .join(Document, Passage.document_id == Document.id)
+        .where(Document.case_id == case_id)
+        .order_by(Document.id, Passage.passage_index)
+    )
+    return {f"p{index + 1}": row[0] for index, row in enumerate(result.all())}
+
+
+async def load_demo_package(db, case) -> dict | None:
+    """Load the prebuilt prep package with passage keys resolved to DB ids."""
+    fixture = load_demo_fixture("prep_package")
+    if fixture is None:
+        return None
+    key_map = await build_passage_key_map(db, case.id)
+    return resolve_passage_keys(fixture, key_map)
+
+
+async def load_demo_rehearsal_script(db, case) -> dict | None:
+    """Load the scripted demo rehearsal exchange with resolved passage keys."""
+    fixture = load_demo_fixture("rehearsal_script")
+    if fixture is None:
+        return None
+    key_map = await build_passage_key_map(db, case.id)
+    return resolve_passage_keys(fixture, key_map)
+
+
 def resolve_passage_keys(node, passage_id_map: dict[str, int]):
     """Recursively replace fixture passage keys ("p1") with real DB ids in
     any *_passage_id / *_passage_ids field."""

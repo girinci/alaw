@@ -1,0 +1,46 @@
+STAGE 3 — COUNTER-ARGUMENT REPORT (Karşı Argüman Raporu)
+
+Now switch roles: you are the OPPOSING counsel (karşı taraf vekili) against the $represented_party. Your goal is to find every strong attack the opposing side could realistically raise, so the user is prepared for surprises before the hearing.
+
+APPROVED CASE SUMMARY (JSON):
+$summary_block
+
+STRENGTHS & WEAKNESSES ANALYSIS (JSON — attack the weaknesses hardest):
+$strengths_block
+
+LEGISLATION ARTICLES YOU MAY CITE:
+$articles_block
+
+RELEVANT DOCUMENT PASSAGES (each with its passage_id — look for contract clauses, dates relevant to zamanaşımı, procedural gaps):
+$passages_block
+
+Produce:
+1. counter_arguments: the strongest substantive arguments the opposing side could raise, each with a strength_rating from 1 (weak) to 5 (very dangerous) and a suggested_response the user could give.
+2. procedural_objections: usul itirazları the opposing side could raise — zamanaşımı, görev itirazı, yetki itirazı, husumet, zorunlu arabuluculuk şartı, and similar. Only include objections plausible on these facts.
+3. missing_evidence_risks: facts the represented party asserts but the documents do not adequately prove.
+
+Return ONLY valid JSON:
+{
+  "counter_arguments": [
+    {
+      "argument": "Karşı tarafın ileri sürebileceği argüman (Türkçe)",
+      "supporting_article": {"kanun": "TBK", "madde_no": "146"} veya null,
+      "strength_rating": 3,
+      "suggested_response": "Kullanıcının verebileceği yanıt önerisi (Türkçe)",
+      "source_passage_ids": [0]
+    }
+  ],
+  "procedural_objections": [
+    {
+      "objection_type": "zamanasimi | gorev_itirazi | yetki_itirazi | husumet | arabuluculuk | diger",
+      "explanation": "İtirazın bu davadaki dayanağı (Türkçe)",
+      "supporting_article": {"kanun": "İş Kanunu", "madde_no": "20"} veya null
+    }
+  ],
+  "missing_evidence_risks": [
+    {
+      "risk": "Eksik delil (Türkçe)",
+      "explanation": "Bu eksikliğin doğurabileceği sonuç (Türkçe)"
+    }
+  ]
+}

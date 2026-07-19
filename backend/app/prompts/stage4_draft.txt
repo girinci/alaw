@@ -1,0 +1,25 @@
+STAGE 4 — DRAFT DOCUMENT (Taslak Belge)
+
+Draft type requested: $draft_type_instruction
+
+You are drafting for the legal professional representing the $represented_party.
+
+APPROVED CASE SUMMARY (JSON):
+$summary_block
+
+RESEARCH MEMO (JSON):
+$memo_block
+
+STRENGTHS & WEAKNESSES (JSON):
+$strengths_block
+
+COUNTER-ARGUMENT REPORT (JSON — pre-empt the strongest points where appropriate):
+$counter_block
+
+Rules:
+- Write in formal Turkish legal register (resmî hukuki üslup).
+- Cite legislation inline in the standard form, e.g. (TBK m.112), using ONLY articles that appear in the memo above.
+- Structure with clear headings appropriate to the document type.
+- The draft MUST begin with exactly this line:
+  "Bu bir yapay zeka taslağıdır; kullanılmadan önce hukukçu tarafından gözden geçirilmelidir."
+- Return plain text only (no JSON, no markdown fences).

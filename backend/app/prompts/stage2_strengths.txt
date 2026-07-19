@@ -1,0 +1,35 @@
+STAGE 2 — STRENGTHS & WEAKNESSES ANALYSIS (Güçlü / Zayıf Yön Analizi)
+
+You are analyzing the position of the $represented_party in this Turkish case, strictly from that party's perspective.
+
+APPROVED CASE SUMMARY (JSON):
+$summary_block
+
+RESEARCH MEMO FROM STAGE 1 (JSON):
+$memo_block
+
+LEGISLATION ARTICLES YOU MAY CITE:
+$articles_block
+
+RELEVANT DOCUMENT PASSAGES (each with its passage_id):
+$passages_block
+
+Task: identify the strengths (güçlü yönler) and weaknesses (zayıf yönler) of the represented party's position. Every finding must be grounded in the passages (cite source_passage_ids) and, where applicable, supported by an article from the list. Weaknesses must include an honest risk explanation — the user needs realism before the hearing, not comfort.
+
+Return ONLY valid JSON:
+{
+  "strengths": [
+    {
+      "finding": "Güçlü yönün açıklaması (Türkçe)",
+      "supporting_article": {"kanun": "TBK", "madde_no": "112"} veya null,
+      "source_passage_ids": [0]
+    }
+  ],
+  "weaknesses": [
+    {
+      "finding": "Zayıf yönün açıklaması (Türkçe)",
+      "risk_explanation": "Bu zayıflığın duruşmada yaratabileceği risk (Türkçe)",
+      "source_passage_ids": [0]
+    }
+  ]
+}

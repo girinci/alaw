@@ -1,0 +1,27 @@
+STAGE 1 — LEGAL RESEARCH MEMO (Hukuki Araştırma Memosu)
+
+You are preparing a research memo for the legal professional representing the $represented_party in this Turkish case.
+
+APPROVED CASE SUMMARY (JSON):
+$summary_block
+
+RAG-RETRIEVED LEGISLATION ARTICLES (the ONLY articles you may cite):
+$articles_block
+
+RELEVANT DOCUMENT PASSAGES (each with its passage_id — the ONLY passages you may reference):
+$passages_block
+
+Task: for each retrieved article that is genuinely relevant, explain WHY it matters for THIS specific case and connect it to concrete facts in the passages. Skip retrieved articles that are not actually relevant — quality over quantity. Never cite an article that is not in the list above.
+
+Return ONLY valid JSON:
+{
+  "memo_items": [
+    {
+      "kanun": "kanun adı kısaltması veya adı (ör. TBK, İş Kanunu)",
+      "madde_no": "112",
+      "why_relevant": "Bu maddenin bu davayla ilgisinin açıklaması (Türkçe)",
+      "connection_to_case": "Somut olaydaki hangi olgu/iddia ile bağlantılı olduğu (Türkçe)",
+      "related_passage_ids": [0]
+    }
+  ]
+}

@@ -107,3 +107,93 @@ class CaseSummaryOut(BaseModel):
 class CaseSummaryUpdate(BaseModel):
     summary: CaseSummaryData
     approved: bool = False
+
+
+# ---------- Preparation package (Module C stage outputs) ----------
+
+class ArticleRef(BaseModel):
+    """A legislation citation like [TBK m.112]."""
+
+    kanun: str
+    madde_no: str
+    # Set by the citation verification layer when the article was not in
+    # the RAG-retrieved list (hallucination safeguard)
+    dogrulanamadi: bool = False
+
+
+class MemoItem(BaseModel):
+    kanun: str
+    madde_no: str
+    why_relevant: str
+    connection_to_case: str
+    related_passage_ids: list[int] = []
+    dogrulanamadi: bool = False
+
+
+class ResearchMemo(BaseModel):
+    memo_items: list[MemoItem] = []
+
+
+class StrengthItem(BaseModel):
+    finding: str
+    supporting_article: ArticleRef | None = None
+    source_passage_ids: list[int] = []
+
+
+class WeaknessItem(BaseModel):
+    finding: str
+    risk_explanation: str
+    source_passage_ids: list[int] = []
+
+
+class StrengthsWeaknesses(BaseModel):
+    strengths: list[StrengthItem] = []
+    weaknesses: list[WeaknessItem] = []
+
+
+class CounterArgument(BaseModel):
+    argument: str
+    supporting_article: ArticleRef | None = None
+    strength_rating: int = Field(ge=1, le=5, default=3)
+    suggested_response: str = ""
+    source_passage_ids: list[int] = []
+
+
+class ProceduralObjection(BaseModel):
+    # zamanasimi / gorev_itirazi / yetki_itirazi / husumet / arabuluculuk / diger
+    objection_type: str
+    explanation: str
+    supporting_article: ArticleRef | None = None
+
+
+class MissingEvidenceRisk(BaseModel):
+    risk: str
+    explanation: str
+
+
+class CounterReport(BaseModel):
+    counter_arguments: list[CounterArgument] = []
+    procedural_objections: list[ProceduralObjection] = []
+    missing_evidence_risks: list[MissingEvidenceRisk] = []
+
+
+class UnverifiedCitation(BaseModel):
+    stage: str  # memo / strengths_weaknesses / counter_arguments / draft
+    citation_type: Literal["legislation", "passage"]
+    citation: str
+    context: str
+
+
+class PrepPackageOut(BaseModel):
+    id: int
+    case_id: int
+    research_memo: ResearchMemo | None = None
+    strengths_weaknesses: StrengthsWeaknesses | None = None
+    counter_arguments: CounterReport | None = None
+    draft_text: str | None = None
+    unverified_citations: list[UnverifiedCitation] = []
+    created_at: datetime
+
+
+class DraftRequest(BaseModel):
+    draft_type: Literal["dilekce", "degerlendirme_notu"]
