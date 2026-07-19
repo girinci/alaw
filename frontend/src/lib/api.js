@@ -117,10 +117,11 @@ export async function streamSSE(url, options = {}, handlers = {}) {
   for (;;) {
     const { done, value } = await reader.read();
     if (done) break;
-    buffer += decoder.decode(value, { stream: true });
+    // Normalize CRLF (sse-starlette emits \r\n) so event separators match.
+    buffer = (buffer + decoder.decode(value, { stream: true })).replace(/\r\n/g, "\n");
     let separator;
     while ((separator = buffer.indexOf("\n\n")) !== -1) {
-      const rawEvent = buffer.slice(0, separator).replace(/\r/g, "");
+      const rawEvent = buffer.slice(0, separator);
       buffer = buffer.slice(separator + 2);
       if (rawEvent.trim()) dispatch(rawEvent);
     }
