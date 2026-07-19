@@ -197,3 +197,77 @@ class PrepPackageOut(BaseModel):
 
 class DraftRequest(BaseModel):
     draft_type: Literal["dilekce", "degerlendirme_notu"]
+
+
+# ---------- Rehearsal mode (Module D) ----------
+
+class AnswerEvaluation(BaseModel):
+    """Structured evaluation produced after each user answer."""
+
+    answer_strength: int = Field(ge=1, le=5)
+    missed_points: list[str] = []
+    suggested_articles: list[ArticleRef] = []
+    better_response_hint: str = ""
+
+
+class RehearsalAnswerIn(BaseModel):
+    answer: str = Field(min_length=1, max_length=8000)
+
+
+class TranscriptMessage(BaseModel):
+    role: Literal["ai", "user"]
+    content: str
+    seed_id: int | None = None
+    evaluation: AnswerEvaluation | None = None
+
+
+class QuestionSeed(BaseModel):
+    """One entry of the rehearsal question bank, built from the
+    counter-argument report."""
+
+    id: int
+    kind: Literal["counter_argument", "procedural_objection", "missing_evidence"]
+    text: str
+    supporting_article: ArticleRef | None = None
+    suggested_response: str = ""
+    presses: int = 0
+    covered: bool = False
+
+
+class RehearsalSessionOut(BaseModel):
+    id: int
+    case_id: int
+    started_at: datetime
+    ended_at: datetime | None
+    messages: list[TranscriptMessage] = []
+    question_bank: list[QuestionSeed] = []
+    has_report: bool = False
+
+
+class CounterArgumentPerformance(BaseModel):
+    seed_id: int | None = None
+    argument: str
+    handled: Literal["iyi", "orta", "zayif", "ele_alinmadi"] = "orta"
+    note: str = ""
+
+
+class AnswerHighlight(BaseModel):
+    question: str = ""
+    answer_excerpt: str = ""
+    comment: str = ""
+
+
+class RecommendedArticle(BaseModel):
+    kanun: str
+    madde_no: str
+    reason: str = ""
+
+
+class RehearsalReport(BaseModel):
+    overall_summary: str
+    overall_score: int = Field(ge=1, le=5, default=3)
+    strongest_answer: AnswerHighlight | None = None
+    weakest_answer: AnswerHighlight | None = None
+    counter_argument_performance: list[CounterArgumentPerformance] = []
+    recommended_articles: list[RecommendedArticle] = []
+    recommendations: list[str] = []

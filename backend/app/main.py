@@ -9,7 +9,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from .config import get_settings
 from .database import init_db
-from .routers import cases, documents, package, passages, prepare
+from .routers import cases, documents, package, passages, prepare, rehearsal
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 
@@ -50,6 +50,7 @@ app.include_router(documents.router)
 app.include_router(passages.router)
 app.include_router(prepare.router)
 app.include_router(package.router)
+app.include_router(rehearsal.router)
 
 
 @app.get("/api/health")

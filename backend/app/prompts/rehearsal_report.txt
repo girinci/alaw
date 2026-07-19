@@ -1,0 +1,28 @@
+The rehearsal session has ended. Produce the REHEARSAL REPORT for the user, who represents the $represented_party.
+
+QUESTION BANK (JSON — seeds derived from the counter-argument report; "covered" shows which were used):
+$bank_block
+
+FULL TRANSCRIPT WITH PER-ANSWER EVALUATIONS (JSON):
+$transcript_block
+
+Write an honest, constructive performance report in Turkish:
+- overall_summary: 3-5 sentences on overall courtroom readiness
+- overall_score: 1-5 (consistent with the per-answer evaluations)
+- strongest_answer / weakest_answer: quote a short excerpt and explain why
+- counter_argument_performance: one entry per seed — handled "iyi", "orta", "zayif", or "ele_alinmadi" if never reached
+- recommended_articles: articles the user should re-study; ONLY articles appearing in the seeds/evaluations
+- recommendations: 3-5 concrete preparation actions before the real hearing
+
+Return ONLY valid JSON:
+{
+  "overall_summary": "",
+  "overall_score": 3,
+  "strongest_answer": {"question": "", "answer_excerpt": "", "comment": ""},
+  "weakest_answer": {"question": "", "answer_excerpt": "", "comment": ""},
+  "counter_argument_performance": [
+    {"seed_id": 1, "argument": "", "handled": "iyi", "note": ""}
+  ],
+  "recommended_articles": [{"kanun": "TBK", "madde_no": "146", "reason": ""}],
+  "recommendations": [""]
+}
